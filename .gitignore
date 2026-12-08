@@ -1,0 +1,11 @@
+# Dependencies and build output
+node_modules/
+frontend/dist/
+
+# Logs and editor files
+*.log
+.DS_Store
+.vscode/
+.idea/
+
+# NOTE: the real .env file is intentionally NOT ignored. The assignment requires it to be committed.
